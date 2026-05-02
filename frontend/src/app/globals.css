@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; background:#0b1020; color:#fff; margin:0; }
+.card{background:#141a2e;padding:12px;border-radius:12px;margin-bottom:10px}
+.live{color:#2ee57b;font-weight:bold}.closed{color:#f87171}.badge{padding:2px 8px;border-radius:20px;background:#1f2937}
+button{background:#2563eb;color:#fff;border:0;padding:8px 12px;border-radius:8px}button:disabled{opacity:.5}

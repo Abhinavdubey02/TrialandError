@@ -1,0 +1,8 @@
+{
+  "name": "cricket-predict-demo",
+  "private": true,
+  "scripts": {
+    "demo": "bash scripts/demo-dev.sh",
+    "demo:public": "bash scripts/demo-public.sh"
+  }
+}
